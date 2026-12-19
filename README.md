@@ -1,5 +1,8 @@
 # Backend ERP — NestJS e Prisma
 
+[![Validação CI](https://github.com/domgaga79/nestJS-backend/actions/workflows/ci.yml/badge.svg)](https://github.com/domgaga79/nestJS-backend/actions/workflows/ci.yml)
+
+
 API de estudo e portfólio para operações de gestão empresarial, com cadastro de usuários, clientes, produtos e pedidos.
 
 ## Tecnologias
@@ -51,3 +54,7 @@ Os scripts estão declarados em `package.json`. Sua execução e um novo deploy 
 Projeto baseado no starter do [NestJS](https://github.com/nestjs/nest), framework de código aberto sob licença MIT. A licença do framework não equivale a uma licença de distribuição do código deste projeto; o pacote declara `UNLICENSED`.
 
 [Portfólio Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas)
+
+## Validação automatizada
+
+Instala dependências do lock, valida e gera Prisma, compila NestJS e roda a suíte Jest existente com URL fictícia de banco. Não inicia banco, não executa e2e nem faz deploy. [Acompanhar execução](https://github.com/domgaga79/nestJS-backend/actions/workflows/ci.yml).
